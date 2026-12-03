@@ -1,0 +1,6 @@
+{
+  "name": "Dipti AI",
+  "description": "Personal Android voice assistant supporting Odia, Roman Mundari, and English with online Gemini AI, offline command engine, CameraX capture, and device controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

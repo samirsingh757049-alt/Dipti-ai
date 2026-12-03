@@ -1,0 +1,50 @@
+<resources>
+    <string name="app_name">Dipti AI</string>
+    <string name="brand_title">DIPTI AI</string>
+    <string name="brand_subtitle_devanagari">दीप्ति</string>
+    <string name="brand_tagline">Personal Voice Assistant</string>
+
+    <string name="status_online">Online AI</string>
+    <string name="status_offline">Offline AI</string>
+    <string name="status_listening">Listening…</string>
+    <string name="status_thinking">Thinking…</string>
+    <string name="status_speaking">Speaking…</string>
+    <string name="status_ready">Ready</string>
+    <string name="status_wake_active">Hey Dipti Active</string>
+    <string name="status_mic_privacy">MIC ACTIVE</string>
+
+    <string name="lang_odia">ଓଡ଼ିଆ (Odia)</string>
+    <string name="lang_mundari">Mundari (Roman)</string>
+    <string name="lang_english">English</string>
+
+    <string name="voice_female">Female</string>
+    <string name="voice_male">Male</string>
+
+    <string name="input_placeholder">Ask Dipti or type a command…</string>
+    <string name="cd_settings">Open Settings</string>
+    <string name="cd_back">Navigate Back</string>
+    <string name="cd_mic_start">Start voice listening</string>
+    <string name="cd_mic_stop">Stop listening</string>
+    <string name="cd_send">Send message</string>
+    <string name="cd_camera">Open Camera</string>
+    <string name="cd_flashlight">Toggle Flashlight</string>
+    <string name="cd_stop_speaking">Stop speaking</string>
+    <string name="cd_speak_message">Read response aloud</string>
+    <string name="cd_dipti_logo">Dipti AI Emblem</string>
+    <string name="cd_shutter">Capture photo</string>
+    <string name="cd_switch_camera">Switch front or back camera</string>
+    <string name="cd_toggle_flash">Toggle camera flash</string>
+
+    <string name="settings_title">Assistant Settings</string>
+    <string name="camera_title">Dipti Camera</string>
+    <string name="wake_service_channel_name">Hey Dipti Voice Activation</string>
+    <string name="wake_service_channel_desc">Shows when Dipti AI is actively listening for the wake word with your permission.</string>
+    <string name="wake_service_notification_title">Dipti AI Microphone Active</string>
+    <string name="wake_service_notification_text">Listening for \"Hey Dipti\". Tap Stop anytime to turn off the microphone.</string>
+    <string name="action_stop">Stop</string>
+    <string name="action_open">Open</string>
+    <string name="action_confirm_call">Place Call</string>
+    <string name="action_dial_instead">Open Dialer</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_clear">Clear</string>
+</resources>
